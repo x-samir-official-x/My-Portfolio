@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+  crossorigin="anonymous"
+  referrerpolicy="no-referrer"
+/>
+ <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <link rel="icon" href="icons/code-1.png" type="logo"/>
+</head>
+<body>
+  
+  <!-- ====== NAVBAR ====== -->
+<nav class="nav">
+<div class="nav__brand">
+    <span class="logo-icon"><i class="fas fa-code"></i></span>
+    <div class="logo-title">
+      <span class="logo-text">Samir Sayed</span>
+      <span class="logo-subtitle">FRONTEND DEVELOPER</span>
+    </div>
+  </div>
+  <div class="nav__links">
+    <a href="#hero" class="nav-link active">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#services" class="nav-link">Services</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+  <div class="nav__actions">
+    <button class="toggle-theme">🌙</button>
+    <button class="nav__burger">☰</button>
+  </div>
+</nav>
+
+
+  <!-- ====== HERO ====== -->
+  <section id="hero" class="hero container">
+    <div class="hero__text">
+      <h1>Hello, I'm <span id="typewriter"></span></h1>
+      <div class="hero-mini-badge">
+     ✨Creative Developer • Digital Marketer • Brand Builder
+  </div>
+    <div class="hero-stats">
+
+  <div class="hero-stat">
+    <h3>10+</h3>
+    <span>Projects</span>
+  </div>
+
+  <div class="hero-stat">
+    <h3>1+</h3>
+    <span>Years Experience</span>
+  </div>
+
+  <div class="hero-stat">
+    <h3>5+</h3>
+    <span>Brand Ideas</span>
+  </div>
+
+</div>
+      <p>A passionate web developer who loves creating interactive websites and applications.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn">Hire Me</a>
+        <a href="CV/CV samir.pdf" download class="btn btn--ghost">Download CV for Didital Marketing</a>
+      </div>
+      <div class="hero__badges">
+        <span class="badge">HTML5</span>
+        <span class="badge">CSS3</span>
+        <span class="badge">JavaScript</span>
+        <span class="badge">Python</span>
+      </div>
+    </div>
+    <div class="hero__art"></div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section id="about" class="about container">
+    <h2 class="section-title">About Me</h2>
+    <p>I’m a full-stack developer with a passion for learning and building beautiful digital experiences. 
+       I enjoy solving problems, exploring new technologies, and constantly improving my skills.</p>
+    <div class="about__cards">
+      <div class="card">🎓 English E-commerce</div>
+      <div class="card"><span class="logo-about"><i class="fas fa-code"></i> </span> 1+ Years of Web Dev</div>
+      <div class="card">🚀 Freelancer & Open Source</div>
+    </div>
+  </section>
+
+  <!-- ====== SERVICES ====== -->
+<section id="services" class="services container">
+
+  <h2 class="section-title">What I Do</h2>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon">
+        <i class="fas fa-code"></i>
+      </div>
+
+      <h3>Web Development</h3>
+
+      <p>
+        Building responsive modern websites with smooth UI and interactive experiences.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <i class="fas fa-bullhorn"></i>
+      </div>
+
+      <h3>Digital Marketing</h3>
+
+      <p>
+        Helping brands grow through content strategy, SEO, and social media marketing.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <i class="fas fa-palette"></i>
+      </div>
+
+      <h3>Brand Identity</h3>
+
+      <p>
+        Creating visual identities and branding systems that make businesses stand out.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <i class="fas fa-layer-group"></i>
+      </div>
+
+      <h3>UI/UX Design</h3>
+
+      <p>
+        Designing modern interfaces focused on user experience and clean visuals.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- ====== SKILLS ====== -->
+  <section id="skills" class="skills container">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills__list">
+      <div class="skill">
+        <div class="skill__top"><span>HTML</span><span>95%</span></div>
+        <div class="skill__bar"><span data-width="95%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill__top"><span>CSS</span><span>90%</span></div>
+        <div class="skill__bar"><span data-width="90%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill__top"><span>JavaScript</span><span>85%</span></div>
+        <div class="skill__bar"><span data-width="85%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill__top"><span>Python</span><span>50%</span></div>
+        <div class="skill__bar"><span data-width="50%"></span></div>
+      </div>
+    </div>
+  </section>
+  <div class="skills__cards">
+  <div class="skill-card">
+    <div class="skill-card__inner">
+      <div class="skill-card__front">
+        <img src="icons/html.png" alt="HTML5 Icon" class="skill-icon">
+        <h3>HTML</h3>
+      </div>
+      <div class="skill-card__back">
+        <p>Structuring the web with semantic markup.</p>
+      </div>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-card__inner">
+      <div class="skill-card__front">
+       <img src="icons/css-3.png" alt="CSS3 Icon" class="skill-icon">
+        <h3>CSS</h3>
+      </div>
+      <div class="skill-card__back">
+        <p>Styling pages with modern layouts and animations.</p>
+      </div>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-card__inner">
+      <div class="skill-card__front">
+        <img src="icons/java-script.png" alt="JavaScript Icon" class="skill-icon">
+        <h3>JavaScript</h3>
+      </div>
+      <div class="skill-card__back">
+        <p>Adding interactivity and dynamic functionality.</p>
+      </div>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-card__inner">
+      <div class="skill-card__front">
+        <img src="icons/python.png" alt="React Icon" class="skill-icon">
+        <h3>Python</h3>
+      </div>
+      <div class="skill-card__back">
+        <p>Writing clean and reusable Python code</p>
+      </div>
+    </div>
+  </div>
+</div>
+    </section>
+
+  <!-- ====== PROJECTS ====== -->
+  <section id="projects" class="projects container">
+    <h2 class="section-title">Projects</h2>
+    <div class="filter">
+      <button class="filter__btn active" data-filter="all">All</button>
+      <button class="filter__btn" data-filter="web">Web</button>
+      <button class="filter__btn" data-filter="ui">UI</button>
+    </div>
+    <div class="grid">
+
+      <div class="project-card" data-category="web">
+        <img src="Image/portfolio.jpg" alt="Project 1" />
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio built with HTML, CSS, and JS.</p>
+        <div class="project-status">
+  <span class="live-dot"></span>
+  Featured Project
+</div>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+<p>A personal website to showcase skills and projects.</p>
+<div class="project-footer">
+  <button class="btn btn--small view-project">View Project</button>
+  <div class="tags">
+    <img src="icons/html.png" alt="HTML5 Icon" class="tag-icon">
+    <img src="icons/css-3.png" alt="CSS3 Icon" class="tag-icon">
+    <img src="icons/java-script.png" alt="JavaScript Icon" class="tag-icon">
+  </div>
+</div>
+<div class="project-features">
+
+  <span>Responsive Design</span>
+  <span>Modern UI</span>
+  <span>Interactive Elements</span>
+
+</div>
+
+
+      </div>
+      <div class="project-card" data-category="ui">
+        <img src="Image/Figma UI 2.jpg" alt="Project 1" />
+        <h3>UI Design</h3>
+        <p>Modern web UI built in Figma.</p>
+        <div class="tags"><span>UI</span><span>Design</span></div>    
+       <p>A personal website to showcase skills and projects.</p>
+<div class="project-footer">
+  <button class="btn btn--small view-project">View Project</button>
+</div>
+
+<div class="project-features">
+
+  <span>Figma</span>
+  <span>Glassmorphism</span>
+  <span>Creative Layout</span>
+
+</div>
+
+      </div>
+    </div>
+
+<p></p>
+
+    <div class="project-card" data-category="web">
+
+  <img src="Image/WhatsApp Image 2026-05-03 at 1.20.47 AM.jpeg" alt="Cafe Marketing Project" />
+
+
+  <h3>Café Digital Branding</h3>
+  <div class="project-status">
+    <span class="live-dot"></span>
+    Real Client Project
+  </div>
+
+  <p>
+    A complete branding and digital marketing concept for a modern café experience.
+  </p>
+
+  <div class="project-features">
+
+    <span>Branding</span>
+    <span>SEO</span>
+    <span>Social Media</span>
+
+  </div>
+
+  <div class="project-footer">
+
+    <button class="btn btn--small view-project">
+      View Project
+    </button>
+
+    <div class="tags">
+
+      <img src="icons/html.png" class="tag-icon">
+      <img src="icons/css-3.png" class="tag-icon">
+
+    </div>
+
+  </div>
+
+</div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+   <section id="contact" class="contact container">
+    <h2 class="section-title">Contact Me</h2>
+    <p>If you have any questions or would like to work together, feel free to reach out!</p>
+  <div class="contact-card">
+  <form id="contactForm">
+    <div class="form-row">
+      <label>Name</label>
+      <input type="text" id="name" required />
+    </div>
+    <div class="form-row">
+      <label>Email</label>
+      <input type="email" id="email" required />
+    </div>
+    <div class="form-row">
+      <label>Message</label>
+      <textarea id="message" rows="4" required></textarea>
+    </div>
+    <button type="submit" class="btn send-btn">Send Message 🚀</button>
+    <div id="formMsg"></div>
+  </form>
+  <div class="contact-icon-wrapper">
+  <div class="contact-icon">✉️</div>
+</div>
+</div>
+    
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    © 2025 MyPortfolio. All rights reserved.
+  </footer>
+
+  <!-- ====== TO TOP BTN ====== -->
+  <button class="to-top">↑</button>
+
+  <!-- ====== MODAL ====== -->
+  <div class="modal">
+  <div class="modal__dialog">
+    <button class="modal__close">&times;</button>
+    <h3>Project Details</h3>
+    <p>Here will be the project details and images.</p>
+  </div>
+</div>
+
+  </div>
+  <div class="socials">
+  <a href="https://www.facebook.com/x.samir.official.x" target="_blank">
+    <img src="icons/facebook.png" alt="Facebook" class="social-icon">
+  </a>
+  <a href="https://www.instagram.com/x_samir_official_x" target="_blank">
+    <img src="icons/instagram.png" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://github.com/x-samir-official-x" target="_blank">
+    <img src="icons/github.png" alt="GitHub" class="social-icon">
+  </a>
+  <a href="https://www.linkedin.com/in/samir-sayed-79a32436a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+    <img src="icons/linkedin.png" alt="LinkedIn" class="social-icon">
+  </a>
+  <a href="https://wa.me/201200505324" target="_blank">
+    <img src="icons/whatsapp.png" alt="TikTok" class="social-icon">
+  </a>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
